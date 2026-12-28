@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India's 30-day prior price rule: what WooCommerce stores must show from 1 January 2027</title>
+<meta name="description" content="Plain-English guide to the Consumer Protection (E-Commerce) (Amendment) Rules, 2026 for WooCommerce stores: prior price, dark-pattern self-audit certificate and grievance officer details.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="India's 30-day prior price rule for WooCommerce stores">
+<meta property="og:description" content="What to show from 1 January 2027, with a worked example and a checklist.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://duartemganhao-del.github.io/woocommerce-india-rules/">
+<meta property="og:image" content="https://duartemganhao-del.github.io/woocommerce-india-rules/prior-price.png">
+<link rel="canonical" href="https://duartemganhao-del.github.io/woocommerce-india-rules/">
+<style>
+@font-face{font-family:Manrope;src:url(fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/manrope-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+20A0-20CF}
+:root{--navy:#202564;--saffron:#e5a024;--ink:#1d1d1f;--soft:#5b5d66;--line:#dcdde3;--tint:#fdf4e1}
+*{box-sizing:border-box}
+body{margin:0;font:400 18px/1.65 Manrope,system-ui,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--navy);color:#fff;padding:64px 24px 56px}
+header>div,footer>div{max-width:720px;margin:0 auto}
+main{max-width:768px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.1;letter-spacing:-.025em;margin:0 0 20px;text-wrap:balance}
+header p{margin:0;font-size:20px;line-height:1.5;color:#dfe1f5}
+main{padding:40px 24px 24px}
+h2{font-size:28px;line-height:1.2;letter-spacing:-.015em;margin:56px 0 12px;color:var(--navy)}
+h3{font-size:19px;margin:28px 0 4px}
+a{color:var(--navy);text-underline-offset:3px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}
+th{color:var(--soft);font-weight:600}
+.lowest td{background:var(--tint);font-weight:700}
+.lowest td:first-child{padding-left:12px}
+img{max-width:100%;height:auto;border:1px solid var(--line);display:block;margin:20px 0 8px}
+figcaption{font-size:15px;color:var(--soft)}
+figure{margin:0}
+.get{background:var(--tint);border-radius:12px;padding:24px 28px;margin:32px 0}
+.get p{margin:0 0 14px}
+.btn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;padding:12px 22px;border-radius:8px;text-decoration:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+li{margin:6px 0}
+footer{padding:24px;font-size:15px;color:var(--soft)}
+footer>div{border-top:1px solid var(--line);padding-top:24px}
+</style>
+</head>
+<body>
+<header><div>
+<h1>India's 30-day prior price rule for WooCommerce stores</h1>
+<p>From 1 January 2027, a reduced price in an Indian online store must appear with its prior price: the lowest price of the 30 days before the reduction.</p>
+</div></header>
+<main>
+<p>The rule comes from the Consumer Protection (E-Commerce) (Amendment) Rules, 2026, notified as G.S.R. 789(E) on 9 September 2026. The same text asks for a yearly dark-pattern self-audit and for contact details that many stores do not show today. This page covers what a store that sells its own products has to do.</p>
+
+<h2>Does it apply to my store?</h2>
+<p>Most likely, if you sell to customers in India from your own website. The 2020 rules, which these amend, cover "all models of e-commerce", including brands that sell only their own goods. They also cover businesses outside India that systematically sell to consumers in India.</p>
+<p>They do not cover a person who sells something privately, outside any regular business.</p>
+
+<h2>What counts as the prior price</h2>
+<p>Rule 4(13) defines it as the lowest price in the thirty days before the price reduction was announced. That is often not the price you cross out. Take a kurta with this history:</p>
+<div class="scroll"><table>
+<thead><tr><th>When</th><th>Price</th><th>What happened</th></tr></thead>
+<tbody>
+<tr><td>60 days ago</td><td>₹1,500</td><td>Normal price</td></tr>
+<tr class="lowest"><td>20 days ago</td><td>₹899</td><td>Festival offer, for 8 days</td></tr>
+<tr><td>12 days ago</td><td>₹2,000</td><td>New normal price</td></tr>
+<tr><td>Today</td><td>₹999</td><td>You announce a sale</td></tr>
+</tbody></table></div>
+<p>The store shows <s>₹2,000</s> ₹999, which looks like half price. The prior price is <strong>₹899</strong>, and it has to be shown next to the ₹999.</p>
+
+<h2>Showing it in WooCommerce</h2>
+<p>WooCommerce keeps the current regular price and sale price, but not the earlier ones. So you need a record of your prices before you can show the right figure.</p>
+<h3>By hand</h3>
+<p>Keep a sheet with every price change and its date. Before each sale, find the lowest price of the last 30 days and write it in the product's short description. Remove it when the sale ends. This is workable with a handful of products.</p>
+<h3>With a plugin</h3>
+<p>A plugin can record each change and print the prior price by itself. It cannot know prices from before it was installed, so set it up before your next sale.</p>
+<figure><img src="prior-price.png" width="1200" height="780" alt="WooCommerce product page: ₹2,000 crossed out, ₹999, and below it: Prior price ₹899, lowest in the 30 days before this reduction"><figcaption>The kurta above, with the prior price added by the plugin below.</figcaption></figure>
+<div class="get"><p><strong>Ganhao Dark Pattern Audit &amp; Prior Price for India</strong> is a free plugin made by the author of this page. It records prices, shows the prior price, and includes the self-audit and the contact page described next.</p><a class="btn" href="https://wordpress.org/plugins/ganhao-dark-pattern-audit-prior-price-for-india/">Get it on WordPress.org</a></div>
+
+<p>The whole setup in 98 seconds: <a href="https://youtu.be/900XOhaCheA">watch the video guide</a>.</p>
+
+<h3>Which plugins are there?</h3>
+<p>These four cover at least one of the duties, checked on WordPress.org on 28 December 2026. There are others. The first is mine, so look at the rest before you choose. All four are free to install.</p>
+<div class="scroll"><table>
+<thead><tr><th>Plugin</th><th>Prior price</th><th>Self-audit checklist</th><th>Grievance officer details</th></tr></thead>
+<tbody>
+<tr><td><a href="https://wordpress.org/plugins/ganhao-dark-pattern-audit-prior-price-for-india/">Ganhao Dark Pattern Audit &amp; Prior Price for India</a></td><td>Yes</td><td>Yes, with certificate</td><td>Yes</td></tr>
+<tr><td><a href="https://wordpress.org/plugins/sachdaam-prior-price-for-woocommerce/">SachDaam Prior Price for WooCommerce</a></td><td>Yes, and exports the price record</td><td>No</td><td>No</td></tr>
+<tr><td><a href="https://wordpress.org/plugins/niviinfo-india-store-disclosures/">NiviInfo India Store Disclosures</a></td><td>In the paid add-on</td><td>No, links to your certificate</td><td>Yes</td></tr>
+<tr><td><a href="https://wordpress.org/plugins/wc-price-history/">WC Price History</a></td><td>Yes, made for the EU rule</td><td>No</td><td>No</td></tr>
+</tbody></table></div>
+
+<h2>The yearly dark-pattern self-audit</h2>
+<p>Rule 4(15) asks you to follow the 2023 Guidelines on dark patterns, check your own store every year, and display a certificate prominently. The rules do not set a format for the certificate, and you issue it yourself. Sign it only after you have really checked.</p>
+<p>Go through your store as a customer, from product page to payment, and look for these 13 patterns:</p>
+<ul>
+<li><strong>False urgency:</strong> timers that restart, or "only 2 left" when it is not true.</li>
+<li><strong>Basket sneaking:</strong> insurance, donations or gift wrap added without being chosen.</li>
+<li><strong>Confirm shaming:</strong> "No, I like paying more" on the decline button.</li>
+<li><strong>Forced action:</strong> having to join a newsletter or buy something else to order.</li>
+<li><strong>Subscription trap:</strong> easy to start, hard to cancel.</li>
+<li><strong>Interface interference:</strong> hidden or greyed-out close and decline buttons.</li>
+<li><strong>Bait and switch:</strong> an advertised item replaced by a dearer one.</li>
+<li><strong>Drip pricing:</strong> fees that first appear at payment.</li>
+<li><strong>Disguised advertisement:</strong> paid reviews or sponsored items without a label.</li>
+<li><strong>Nagging:</strong> pop-ups that return after the customer said no.</li>
+<li><strong>Trick question:</strong> double negatives and confusing checkboxes.</li>
+<li><strong>SaaS billing:</strong> trials that become paid plans without warning.</li>
+<li><strong>Rogue malware:</strong> fake virus warnings or misleading downloads.</li>
+</ul>
+
+<h2>Details to show on the site</h2>
+<ul>
+<li>Legal name, and the addresses of the head office and all branches.</li>
+<li>Email, landline and mobile number of customer care and of the grievance officer.</li>
+<li>For imported goods, the importer's name and details and the country of origin.</li>
+<li>Returns, refunds, warranty, delivery, return shipping cost and payment methods.</li>
+</ul>
+<p>The grievance officer has 48 hours to acknowledge a complaint, must give the customer a copy of it, and has one month to resolve it.</p>
+
+<h2>What no plugin does for you</h2>
+<ul>
+<li>Becoming a partner in the National Consumer Helpline's convergence process, which rule 4(7) asks of every e-commerce entity.</li>
+<li>Answering complaints on time.</li>
+<li>Showing the seller's name on invoices in the same font size as the store's name.</li>
+<li>Labelling sponsored listings, if you have them.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://gazettetracker.com/g/CG-DL-E-10092026-276125">G.S.R. 789(E), Gazette of India, 9 September 2026</a></li>
+<li><a href="https://taxguru.in/corporate-law/consumer-protection-commerce-amendment-rules-2026.html">Full text of the 2026 amendment, with the government's press release (TaxGuru)</a></li>
+</ul>
+</main>
+<footer><div><p>Written by Duarte Ganhão, who makes the plugin mentioned above. Last checked on 28 December 2026. This is general information, not legal advice: ask a lawyer or CA about your own store.</p></div></footer>
+</body>
+</html>
